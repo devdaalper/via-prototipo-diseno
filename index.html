@@ -180,6 +180,17 @@ details[open] .faq-chevron{transform:rotate(180deg)}
 .video-ph span{font-family:'Space Mono',monospace;color:rgba(235,236,224,.55);font-size:14px;letter-spacing:.1em}
 .video-trigger{cursor:pointer}
 
+/* --- controles compartidos --- */
+#site-nav [role="group"]>a,#site-nav [role="group"]>span{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:32px;font-size:12px;line-height:1;white-space:nowrap}
+main a.bg-idea.rounded-full,main button.bg-idea.rounded-full{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;text-align:center}
+
+/* --- comparador editorial: herramienta de revisión, no parte del sitio --- */
+.copy-switcher{position:fixed;left:18px;bottom:18px;z-index:190;max-width:calc(100vw - 236px);background:rgba(37,44,45,.96);color:#ebece0;border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:10px 12px;box-shadow:0 12px 30px rgba(0,0,0,.35);font:12px 'Inter',sans-serif;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.copy-switcher-title{font:10px 'Space Mono',monospace;letter-spacing:.12em;color:#8dc1de;margin-bottom:7px}
+.copy-switcher-options{display:flex;gap:6px;flex-wrap:nowrap}
+.copy-switcher a{display:inline-flex;align-items:center;justify-content:center;min-height:30px;border-radius:999px;padding:6px 9px;text-decoration:none;border:1px solid rgba(255,255,255,.15);background:transparent;color:#ebece0;font-weight:700;white-space:nowrap}
+.copy-switcher a.active{border-color:#A6E115;background:#A6E115;color:#142543}
+
 /* --- modo feedback (siempre activo, pensado para usuario no técnico) --- */
 .fb-chip{position:absolute;top:14px;right:14px;z-index:70;display:inline-flex;align-items:center;gap:7px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:12.5px;line-height:1;padding:9px 14px;border-radius:9999px;cursor:pointer;background:#ffffff;color:#142543;border:1.5px solid #A6E115;box-shadow:0 5px 18px rgba(10,17,25,.28);transition:transform .15s ease}
 .fb-chip:hover{transform:translateY(-1px)}
@@ -226,6 +237,25 @@ details[open] .faq-chevron{transform:rotate(180deg)}
 
 .fb-send.fb-ok{background:#2f6b1f;color:#eaf7d8}
 .fb-fail{margin:10px 12px;padding:10px 12px;border-radius:10px;background:rgba(255,107,107,.12);border:1px solid rgba(255,107,107,.4);color:#ffdede;font-size:12.5px;line-height:1.5}
+
+@media (max-width:639px){
+  .copy-switcher{left:12px;bottom:14px;z-index:201;max-width:none;padding:7px 8px;border-radius:14px}
+  .copy-switcher-title{display:none}
+  .copy-switcher-options{gap:5px}
+  .copy-switcher a{min-width:38px;min-height:42px;padding:8px 11px;font-size:13px}
+  .copy-switcher a span{display:none}
+  .fb-send{right:12px;bottom:14px;min-height:42px;padding:11px 16px}
+  .fb-hint{bottom:76px;width:calc(100vw - 24px);font-size:13px;padding:12px 14px}
+  .fb-chip{top:12px;right:12px;padding:9px 12px}
+  .fb-panel{right:12px;bottom:70px;width:calc(100vw - 24px)}
+  .fb-pop{padding:12px}
+  .fb-pop .card{padding:18px}
+  .fb-pop textarea{min-height:180px}
+  .fb-actions{display:grid;grid-template-columns:1fr 1fr}
+  .fb-a{min-height:44px;padding:10px 14px}
+  .fb-a.del{margin-left:0;grid-column:1/-1}
+  a.bg-idea.rounded-full{padding-left:20px;padding-right:20px;font-size:15px}
+}
 
 .page{display:none}
 .page.active{display:block}
@@ -3228,15 +3258,15 @@ details[open] .faq-chevron{transform:rotate(180deg)}
     if (!panel) {
       panel = document.createElement('aside');
       panel.id = 'copy-proposal-switcher';
+      panel.className = 'copy-switcher';
       panel.setAttribute('aria-label', 'Comparador de propuestas de copy');
-      panel.style.cssText = 'position:fixed;left:18px;bottom:18px;z-index:80;background:#252c2df2;color:#ebece0;border:1px solid #ffffff26;border-radius:16px;padding:10px 12px;box-shadow:0 12px 30px #0005;font:12px Inter,sans-serif;backdrop-filter:blur(12px)';
-      panel.innerHTML = '<div style="font:10px Space Mono,monospace;letter-spacing:.12em;color:#8dc1de;margin-bottom:7px">COMPARAR TITULARES</div><div style="display:flex;gap:6px"><a href="propuesta-a.html" data-copy-option="propuesta-a">A · Control</a><a href="propuesta-b.html" data-copy-option="propuesta-b">B · Precisión</a><a href="propuesta-c.html" data-copy-option="propuesta-c">C · Escala humana</a></div>';
+      panel.innerHTML = '<div class="copy-switcher-title">COMPARAR TITULARES</div><div class="copy-switcher-options"><a href="propuesta-a.html" data-copy-option="propuesta-a"><b>A</b><span> · Control</span></a><a href="propuesta-b.html" data-copy-option="propuesta-b"><b>B</b><span> · Precisión</span></a><a href="propuesta-c.html" data-copy-option="propuesta-c"><b>C</b><span> · Escala humana</span></a></div>';
       document.body.appendChild(panel);
     }
     panel.style.display = lang === 'es' ? 'block' : 'none';
     panel.querySelectorAll('a').forEach(function (a) {
       var active = a.getAttribute('data-copy-option') === stem;
-      a.style.cssText = 'display:inline-block;border-radius:999px;padding:6px 9px;text-decoration:none;border:1px solid ' + (active ? '#a6e115' : '#ffffff26') + ';background:' + (active ? '#a6e115' : 'transparent') + ';color:' + (active ? '#142543' : '#ebece0') + ';font-weight:700';
+      a.classList.toggle('active', active);
     });
   }
   window.viaRoute = route;
