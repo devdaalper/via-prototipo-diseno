@@ -79,13 +79,32 @@
    navy #142543 · ink #252c2d · idea #A6E115 · igloo #8dc1de · bic #1843d4 · ivory #ebece0
    ========================================================================== */
 
+:root{
+  --via-navy:#142543;
+  --via-ink:#252c2d;
+  --via-idea:#A6E115;
+  --via-igloo:#8dc1de;
+  --via-bic:#1843d4;
+  --via-ivory:#ebece0;
+  --via-white:#ffffff;
+  --via-error:#D84C4C;
+  --via-radius-control:4px;
+  --via-radius-card:16px;
+  --via-radius-panel:28px;
+  --via-radius-pill:9999px;
+  --via-content-width:1200px;
+  --via-font-display:'Montserrat',sans-serif;
+  --via-font-body:'Inter',sans-serif;
+  --via-font-label:'Space Mono',monospace;
+}
+
 html{scroll-behavior:smooth}
-body{font-family:'Inter',sans-serif}
+body{font-family:var(--via-font-body)}
 
 /* --- tipografía / marca --- */
-.eyebrow{font-family:'Space Mono',monospace;letter-spacing:.18em;text-transform:uppercase;font-size:12px}
-.logo{display:inline-flex;align-items:baseline;font-family:'Montserrat',sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1}
-.logo .dot{display:inline-block;border-radius:9999px;background:#A6E115;width:.22em;height:.22em;margin:0 .05em}
+.eyebrow{font-family:var(--via-font-label);letter-spacing:.18em;text-transform:uppercase;font-size:12px}
+.logo{display:inline-flex;align-items:baseline;font-family:var(--via-font-display);font-weight:800;letter-spacing:-.02em;line-height:1}
+.logo .dot{display:inline-block;border-radius:var(--via-radius-pill);background:var(--via-idea);width:.22em;height:.22em;margin:0 .05em}
 
 /* rebote del punto del logo (barra) al cargar la página — como una pelota */
 @keyframes via-dot-bounce{
@@ -283,9 +302,8 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         Haz que cada vacante avance. Sin perder el control.
       </h1>
       <p class="text-ivory/70 text-lg md:text-xl leading-relaxed mt-7 max-w-2xl">
-        Atracción, evaluación, entrevista, expediente, contrato y alta en nómina. Desde alto volumen
-        operativo hasta talento especializado y directivo, <span class="text-ivory">todo en una
-        plataforma</span>.
+        De la requisición al primer día: <span class="text-ivory">evidencia para decidir, experiencia
+        humana para elegir y una bolsa de talento que crece contigo</span>.
       </p>
       <div class="mt-9 flex flex-wrap items-center gap-4">
         <a href="contact.html" class="bg-idea text-navy font-display font-bold rounded-full px-7 py-3.5 hover:brightness-95 transition">
@@ -300,24 +318,24 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <!-- Pruebas de solidez: hechos verificables, no adjetivos -->
     <div class="relative mt-12 pt-8 border-t border-white/10 grid grid-cols-2 md:grid-cols-4 gap-6">
       <div>
+        <p class="font-mono text-[11px] text-idea tracking-widest">PRECISIÓN</p>
+        <p class="text-ivory font-display font-bold text-base mt-1.5">Evidencia para decidir</p>
+        <p class="text-ivory/45 text-[13px] mt-0.5">No intuición aislada</p>
+      </div>
+      <div>
+        <p class="font-mono text-[11px] text-idea tracking-widest">EXPERIENCIA</p>
+        <p class="text-ivory font-display font-bold text-base mt-1.5">Tu equipo conserva el criterio</p>
+        <p class="text-ivory/45 text-[13px] mt-0.5">La IA quita carga</p>
+      </div>
+      <div>
+        <p class="font-mono text-[11px] text-idea tracking-widest">ACTIVO PROPIO</p>
+        <p class="text-ivory font-display font-bold text-base mt-1.5">Tu bolsa de talento</p>
+        <p class="text-ivory/45 text-[13px] mt-0.5">No empiezas de cero</p>
+      </div>
+      <div>
         <p class="font-mono text-[11px] text-idea tracking-widest">PERFILES</p>
         <p class="text-ivory font-display font-bold text-base mt-1.5">De operativo a directivo</p>
         <p class="text-ivory/45 text-[13px] mt-0.5">Un proceso configurable</p>
-      </div>
-      <div>
-        <p class="font-mono text-[11px] text-idea tracking-widest">ALCANCE</p>
-        <p class="text-ivory font-display font-bold text-base mt-1.5">Multi-país</p>
-        <p class="text-ivory/45 text-[13px] mt-0.5">Multi-compañía</p>
-      </div>
-      <div>
-        <p class="font-mono text-[11px] text-idea tracking-widest">MÉXICO</p>
-        <p class="text-ivory font-display font-bold text-base mt-1.5">SAT · IMSS · RENAPO</p>
-        <p class="text-ivory/45 text-[13px] mt-0.5">Integración con gobierno</p>
-      </div>
-      <div>
-        <p class="font-mono text-[11px] text-idea tracking-widest">FIRMA</p>
-        <p class="text-ivory font-display font-bold text-base mt-1.5">NOM-151</p>
-        <p class="text-ivory/45 text-[13px] mt-0.5">Con hash y verificación</p>
       </div>
     </div>
   </div>
@@ -330,29 +348,21 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <h2 class="font-display font-extrabold text-ivory text-3xl md:text-5xl tracking-tight mt-4 leading-[1.1]">
       El problema no es encontrar candidatos. Es perderlos dentro del proceso.
     </h2>
-    <p class="text-ivory/60 text-lg leading-relaxed mt-7">
-      Contratar bien es la decisión más cara y lenta que toma una empresa todos los días. Y al final
-      del proceso la pregunta sigue siendo la misma: <span class="text-ivory">¿estoy contratando a la
-      persona correcta?</span>
-    </p>
-    <p class="text-ivory/60 text-lg leading-relaxed mt-4">
-      Porque contratar mal no sólo cuesta dinero. Cuesta tiempo. Y el recurso más valioso de una
-      empresa no es el dinero: <span class="text-idea font-medium">es el tiempo.</span>
-    </p>
+    <p class="text-ivory/60 text-lg leading-relaxed mt-7">v.ia estructura el proceso para que tu equipo compare evidencia, aplique su experiencia y decida con mayor claridad.</p>
   </div>
 
   <div class="grid md:grid-cols-3 gap-4 mt-14 reveal">
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-7">
-      <h3 class="font-display font-bold text-ivory text-lg">El reclutador se ahoga</h3>
-      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Cientos de CVs por vacante. Documentos en mano. Cadenas de WhatsApp interminables. Saltar entre el portal, la hoja de cálculo y el sistema de nómina.</p>
+      <h3 class="font-display font-bold text-ivory text-lg">Menos operación</h3>
+      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">CVs, filtros, documentos y seguimiento en un mismo flujo.</p>
     </div>
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-7">
-      <h3 class="font-display font-bold text-ivory text-lg">El candidato se pierde</h3>
-      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Procesos opacos y fríos. Nadie le avisa en qué va. Y muchas veces no tiene correo — pero sí tiene WhatsApp abierto todo el día.</p>
+      <h3 class="font-display font-bold text-ivory text-lg">Más experiencia</h3>
+      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Tu reclutador entrevista, convence y elige; la IA prepara la evidencia.</p>
     </div>
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-7">
-      <h3 class="font-display font-bold text-ivory text-lg">La empresa paga dos veces</h3>
-      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Le renta la audiencia a las bolsas de trabajo cada vez, y vuelve a pagar por encontrar a la misma persona que ya había encontrado antes.</p>
+      <h3 class="font-display font-bold text-ivory text-lg">Un activo acumulable</h3>
+      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Cada candidato puede alimentar tu propia bolsa para futuras vacantes.</p>
     </div>
   </div>
 </section>
@@ -365,8 +375,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       Un solo flujo. De la requisición al primer día.
     </h2>
     <p class="text-ivory/60 mt-5 max-w-2xl text-lg">
-      Cinco momentos para entenderlo. Nueve etapas para operarlo. La inteligencia artificial se
-      encarga de la carga operativa; tu equipo decide.
+      Nueve etapas conectadas. La plataforma opera; tu equipo decide.
     </p>
   </div>
 
@@ -385,7 +394,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">1</span>
         <h3 class="font-display font-bold text-ivory">Requisición y publicación</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">La solicitud abre el flujo. La vacante se publica en el portal propio, con código QR y redes, y conserva su estatus hasta cubrirse o cancelarse.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Abre el flujo y publica en portal propio, QR y redes.</p>
     </div>
     <!-- 2 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -393,7 +402,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">2</span>
         <h3 class="font-display font-bold text-ivory">Recibir</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Los CVs entran por donde lleguen: correo, WhatsApp, el QR o carga masiva. Un buzón los registra solo, sin que nadie capture nada a mano.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Centraliza CVs de correo, WhatsApp, QR y carga masiva.</p>
     </div>
     <!-- 3 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -401,7 +410,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">3</span>
         <h3 class="font-display font-bold text-ivory">Una sola base</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Cada CV se extrae, se versiona y se guarda entendiendo su <span class="text-ivory/80">significado</span>, no solo sus palabras. Deja de existir la carpeta perdida.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Extrae, versiona y organiza cada perfil en una base unificada.</p>
     </div>
     <!-- 4 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -409,7 +418,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">4</span>
         <h3 class="font-display font-bold text-ivory">Perfil con IA</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">La IA arma el perfil de la vacante y redacta los cuestionarios de filtro. Antes de ver a un solo candidato, ya está claro qué se busca.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Define requisitos y cuestionarios antes de evaluar candidatos.</p>
     </div>
     <!-- 5 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -417,7 +426,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">5</span>
         <h3 class="font-display font-bold text-ivory">Filtrar</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Cuestionarios calificados por IA y por reglas. Ranking de candidatos con porcentaje de compatibilidad y la evidencia que lo sustenta.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Ordena candidatos por reglas, compatibilidad y evidencia.</p>
     </div>
     <!-- 6 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -425,7 +434,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">6</span>
         <h3 class="font-display font-bold text-ivory">Entrevistar</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">El candidato agenda contra el calendario real del reclutador. La plataforma realiza la primera entrevista y tu equipo se concentra en evaluar a quienes superaron los prefiltros.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Autoagenda y realiza la primera entrevista de la plataforma.</p>
     </div>
     <!-- 7 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -433,7 +442,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">7</span>
         <h3 class="font-display font-bold text-ivory">Expediente</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">La documentación se configura por vacante. La IA valida tipo de documento, nombre y vigencia — y cruza los datos con las dependencias de gobierno.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Valida documento, nombre y vigencia; en México cruza fuentes oficiales.</p>
     </div>
     <!-- 8 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -441,7 +450,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">8</span>
         <h3 class="font-display font-bold text-ivory">Contratar</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">El contrato se genera ya lleno, se firma digitalmente y la persona queda registrada en nómina. Aquí termina lo que casi nadie más cubre.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Genera el contrato, firma y prepara el alta en nómina.</p>
     </div>
     <!-- 9 -->
     <div class="rounded-2xl border border-idea/25 bg-idea/[.06] p-6">
@@ -449,7 +458,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">9</span>
         <h3 class="font-display font-bold text-ivory">Incorporar y conservar</h3>
       </div>
-      <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-3">El proceso acompaña hasta el primer día. Después, los perfiles siguen disponibles para vacantes compatibles y pueden reasignarse sin empezar de cero.</p>
+      <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-3">Acompaña hasta el primer día y conserva el perfil para futuras vacantes.</p>
     </div>
   </div>
 </section>
@@ -463,29 +472,21 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight mt-3 leading-[1.1]">
           Más evidencia para decidir.<br>Menos carga para llegar ahí.
         </h2>
-        <p class="text-navy/60 text-lg leading-relaxed mt-6">
-          No es una caja negra que descarta gente en silencio. Es un asistente al que tu equipo le
-          habla en español, dentro del mismo sistema donde ya trabaja.
-        </p>
-        <p class="text-navy/60 text-lg leading-relaxed mt-4">
-          Le pides los mejores candidatos para una vacante y te responde con un orden, un porcentaje
-          de compatibilidad y <span class="text-navy font-medium">la evidencia de por qué</span>. Las
-          grandes contrataciones siguen siendo una decisión humana.
-        </p>
+        <p class="text-navy/60 text-lg leading-relaxed mt-6">El asistente ordena candidatos y muestra la evidencia. La decisión sigue en manos de tu equipo.</p>
       </div>
 
       <div class="space-y-4 reveal">
         <div class="bg-white rounded-2xl border border-navy/10 p-7">
           <h3 class="font-display font-bold text-lg">Explica sus razones</h3>
-          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Cada recomendación viene con el criterio que aplicó, qué le falta a cada candidato y qué hacer con quien no quedó. No es un número sin explicación.</p>
+          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Cada recomendación muestra criterios y brechas del candidato.</p>
         </div>
         <div class="bg-white rounded-2xl border border-navy/10 p-7">
-          <h3 class="font-display font-bold text-lg">Sus instrucciones están a la vista</h3>
-          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Las indicaciones que gobiernan a la IA son configurables y auditables desde el panel de administración. Puedes leer exactamente qué se le pidió — y cambiarlo.</p>
+          <h3 class="font-display font-bold text-lg">Se adapta al proceso</h3>
+          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Perfiles, filtros y documentos se configuran para cada vacante.</p>
         </div>
         <div class="bg-white rounded-2xl border border-navy/10 p-7">
           <h3 class="font-display font-bold text-lg">Libera, no reemplaza</h3>
-          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">v.ia elimina la carga operativa para que Recursos Humanos se concentre en lo que sí requiere una persona: entrevistar, convencer y decidir.</p>
+          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Recursos Humanos recupera tiempo para entrevistar, convencer y decidir.</p>
         </div>
       </div>
     </div>
@@ -499,16 +500,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <h2 class="font-display font-extrabold text-ivory text-3xl md:text-5xl tracking-tight mt-3 leading-[1.1]">
       Antes de contratar, valida lo que importa.
     </h2>
-    <p class="text-ivory/60 text-lg leading-relaxed mt-7">
-      Es la diferencia entre que alguien mire un documento y opine que parece auténtico, y que el
-      sistema lo consulte directamente en la fuente oficial. Cuando contratas a cientos de personas,
-      esa diferencia lo es todo.
-    </p>
-    <p class="text-ivory/60 text-lg leading-relaxed mt-4">
-      Contratar en volumen no falla por falta de tecnología: falla en el trámite local. Por eso no nos
-      quedamos en la superficie de cada país. <span class="text-ivory">Hoy, nuestra integración más
-      profunda es México</span> — y es la prueba de hasta dónde bajamos.
-    </p>
+    <p class="text-ivory/60 text-lg leading-relaxed mt-7">En México, v.ia consulta SAT, IMSS y RENAPO antes del alta en nómina.</p>
   </div>
 
   <div class="grid md:grid-cols-2 gap-4 mt-14 reveal">
@@ -516,18 +508,14 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       <p class="font-mono text-[11px] text-idea tracking-widest">MÉXICO · VALIDACIÓN OFICIAL</p>
       <h3 class="font-display font-bold text-ivory text-xl mt-3">SAT · IMSS · RENAPO</h3>
       <p class="text-ivory/55 text-[15px] leading-relaxed mt-3">
-        La plataforma se conecta con las dependencias para obtener los datos fiscales del timbrado de
-        nómina y <span class="text-ivory/80">validar la autenticidad de los documentos oficiales</span>.
-        Los campos que vienen de gobierno el candidato no los puede editar: se toman de la fuente.
+        Contrasta datos fiscales, identidad y seguridad social con la fuente oficial.
       </p>
     </div>
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-8">
       <p class="font-mono text-[11px] text-idea tracking-widest">FIRMA ELECTRÓNICA</p>
       <h3 class="font-display font-bold text-ivory text-xl mt-3">Con respaldo NOM-151</h3>
       <p class="text-ivory/55 text-[15px] leading-relaxed mt-3">
-        El contrato se genera ya poblado y se firma desde una computadora o un celular. Cada firma
-        queda amparada con <span class="text-ivory/80">verificación por código de un solo uso</span> y
-        un <span class="text-ivory/80">sello criptográfico</span> que prueba que el documento no se alteró.
+        Contrato autollenado, verificación por código y sello criptográfico.
       </p>
     </div>
   </div>
@@ -536,9 +524,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <p class="font-mono text-[11px] text-idea tracking-widest">EXPEDIENTE DIGITAL</p>
     <h3 class="font-display font-bold text-ivory text-xl mt-3">La IA revisa cada documento antes que tú</h3>
     <p class="text-ivory/55 text-[15px] leading-relaxed mt-3 max-w-3xl">
-      Configuras qué documentos pide cada vacante. Al cargarlos, la inteligencia artificial verifica
-      que sean del tipo correcto, que el nombre coincida y que estén vigentes — y avisa al candidato
-      hasta que el expediente esté completo. Nadie llega a su primer día con papeles faltantes.
+      Verifica tipo, nombre y vigencia antes de completar el expediente.
     </p>
     <div class="flex flex-wrap gap-2 mt-6">
       <span class="text-[12.5px] text-ivory/60 border border-white/10 rounded-full px-3.5 py-1.5">Acta de nacimiento</span>
@@ -560,15 +546,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight mt-3 leading-[1.1]">
         Cada candidato que atraes<br>debe convertirse en un activo.
       </h2>
-      <p class="text-navy/60 text-lg leading-relaxed mt-7">
-        Hoy, cada vez que necesitas gente, le vuelves a pagar a un portal de empleo por encontrarla.
-        Y al siguiente proceso, otra vez. Estás rentando una audiencia que nunca será tuya.
-      </p>
-      <p class="text-navy/60 text-lg leading-relaxed mt-4">
-        v.ia genera la <span class="text-navy font-medium">bolsa de trabajo propia de tu empresa</span>,
-        sin dependencias externas, con conexión continua en el tiempo con cada persona que alguna vez
-        tocó tu puerta. Eso no es un gasto que se repite: es un activo que se acumula.
-      </p>
+      <p class="text-navy/60 text-lg leading-relaxed mt-7">Cada candidato atraído alimenta una bolsa propia que puedes reutilizar. Menos dependencia de portales; más valor acumulado.</p>
     </div>
     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mt-14 reveal">
       <div class="bg-white rounded-2xl border border-navy/10 p-7">
@@ -599,8 +577,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       Se conecta con lo que tu empresa ya usa.
     </h2>
     <p class="text-ivory/60 text-lg leading-relaxed mt-6">
-      v.ia no llega a reemplazar tu operación: se enchufa a ella. Con mínimo esfuerzo de tu área de
-      sistemas.
+      Conecta mensajería, agenda, evaluación, ATS, HRIS y nómina por etapas.
     </p>
   </div>
 
@@ -642,54 +619,6 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
   </div>
 </section>
 
-<!-- ALCANCE · FUENTE: Excel ("multi compañía / multi pais / multi idioma") + guion ES-PT.
-     ⚠ NO se nombran países ni clientes: el despliegue en Uruguay/Argentina salió de una
-     reunión interna del cliente y requiere permiso. Ver petición mínima, punto 6. -->
-<section class="max-w-content mx-auto px-6 pb-24">
-  <div class="rounded-[28px] border border-white/10 bg-white/[.03] p-8 md:p-14 reveal">
-    <div class="grid md:grid-cols-2 gap-12 items-start">
-      <div>
-        <p class="eyebrow text-idea">Alcance</p>
-        <h2 class="font-display font-extrabold text-ivory text-3xl md:text-[2.6rem] tracking-tight mt-3 leading-[1.12]">
-          Un mapa lleno de alfileres no contrata a nadie.
-        </h2>
-        <p class="text-ivory/60 text-lg leading-relaxed mt-6">
-          Podríamos enseñarte un mapa con alfileres en veinte países. No te serviría de nada. Una
-          plataforma puede presumir presencia en decenas de países y, en el tuyo, no saber si la
-          identificación que te entregó un candidato es auténtica.
-        </p>
-        <p class="text-ivory/70 text-lg leading-relaxed mt-4">
-          <span class="text-ivory font-medium">La cobertura es fácil de presumir. La profundidad hay
-          que demostrarla.</span>
-        </p>
-        <p class="text-ivory/60 text-lg leading-relaxed mt-4">
-          Estamos abriendo operaciones rápido, y a cada una entramos con el mismo estándar: bajar hasta
-          el trámite local. México es la prueba de hasta dónde llegamos — hasta preguntarle a las
-          dependencias.
-        </p>
-      </div>
-      <div class="grid sm:grid-cols-2 gap-4">
-        <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6">
-          <p class="font-mono text-[11px] text-idea tracking-widest">MULTI-COMPAÑÍA</p>
-          <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-2.5">Varias empresas o marcas del mismo grupo, sobre una sola plataforma, sin que sus datos se mezclen.</p>
-        </div>
-        <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6">
-          <p class="font-mono text-[11px] text-idea tracking-widest">MULTI-PAÍS</p>
-          <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-2.5">Cada país con su propio proceso, sus documentos y sus reglas. Porque contratar no se hace igual en todos lados.</p>
-        </div>
-        <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6">
-          <p class="font-mono text-[11px] text-idea tracking-widest">ESPAÑOL · PORTUGUÉS</p>
-          <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-2.5">La plataforma ya está disponible en español y portugués. Inglés sigue en preparación.</p>
-        </div>
-        <div class="rounded-2xl border border-idea/25 bg-idea/[.06] p-6">
-          <p class="font-mono text-[11px] text-idea tracking-widest">Y MIENTRAS CRECEMOS</p>
-          <p class="text-ivory/70 text-[14.5px] leading-relaxed mt-2.5">No eres el cliente número diez mil. Cuando entramos a tu operación, tu proceso define la configuración.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- EL RITMO · FUENTE: guion .docx + explainer. Desarma el miedo a la implementación. -->
 <section class="px-3 pb-6">
   <div class="relative max-w-[1600px] mx-auto rounded-[28px] overflow-hidden p-8 md:p-16"
@@ -701,12 +630,10 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         En 15 días sabes si funciona.
       </h2>
       <p class="text-ivory/60 text-lg leading-relaxed mt-7">
-        Sabemos cuál es el miedo real: que meterse a un proyecto de tecnología se convierta en un pozo
-        sin fondo de dos años, y que mientras tanto tu operación se detenga. Por eso no pedimos un acto
-        de fe.
+        Prueba el flujo con vacantes reales antes de decidir cómo escalarlo.
       </p>
       <p class="text-ivory/70 text-lg leading-relaxed mt-4">
-        En quince días sabes si funciona. En semanas estás en producción.
+        Configuración, prueba y aprendizaje sobre tu proceso.
       </p>
     </div>
     <div class="relative grid md:grid-cols-3 gap-4 mt-12 reveal">
@@ -738,15 +665,14 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         Recupera el tiempo que hoy<br>se va en operar el proceso.
       </h2>
       <p class="text-navy/60 text-lg leading-relaxed mt-7">
-        No estamos ofreciendo licencias. Estamos ofreciendo tiempo, confianza, velocidad e información
-        — para que encuentres a la persona que va a hacer crecer tu negocio.
+        Conoce cómo v.ia aplicaría evidencia, automatización y experiencia a una vacante real.
       </p>
       <div class="mt-10">
         <a href="contact.html" class="inline-block bg-idea text-navy font-display font-bold rounded-full px-8 py-4 hover:brightness-95 transition">
           Solicitar una demostración &rarr;
         </a>
       </div>
-      <p class="text-navy/40 text-sm mt-6">Transformemos juntos el mundo del reclutamiento.</p>
+      <p class="text-navy/40 text-sm mt-6">Una conversación concreta sobre tu proceso.</p>
     </div>
   </div>
 </section>
@@ -768,9 +694,8 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         Contratar por intuición sale caro.
       </h1>
       <p class="text-ivory/70 text-lg md:text-xl leading-relaxed mt-7 max-w-2xl">
-        Atracción, evaluación, entrevista, expediente, contrato y alta en nómina. Desde alto volumen
-        operativo hasta talento especializado y directivo, <span class="text-ivory">todo en una
-        plataforma</span>.
+        De la requisición al primer día: <span class="text-ivory">evidencia para decidir, experiencia
+        humana para elegir y una bolsa de talento que crece contigo</span>.
       </p>
       <div class="mt-9 flex flex-wrap items-center gap-4">
         <a href="contact.html" class="bg-idea text-navy font-display font-bold rounded-full px-7 py-3.5 hover:brightness-95 transition">
@@ -785,24 +710,24 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <!-- Pruebas de solidez: hechos verificables, no adjetivos -->
     <div class="relative mt-12 pt-8 border-t border-white/10 grid grid-cols-2 md:grid-cols-4 gap-6">
       <div>
+        <p class="font-mono text-[11px] text-idea tracking-widest">PRECISIÓN</p>
+        <p class="text-ivory font-display font-bold text-base mt-1.5">Evidencia para decidir</p>
+        <p class="text-ivory/45 text-[13px] mt-0.5">No intuición aislada</p>
+      </div>
+      <div>
+        <p class="font-mono text-[11px] text-idea tracking-widest">EXPERIENCIA</p>
+        <p class="text-ivory font-display font-bold text-base mt-1.5">Tu equipo conserva el criterio</p>
+        <p class="text-ivory/45 text-[13px] mt-0.5">La IA quita carga</p>
+      </div>
+      <div>
+        <p class="font-mono text-[11px] text-idea tracking-widest">ACTIVO PROPIO</p>
+        <p class="text-ivory font-display font-bold text-base mt-1.5">Tu bolsa de talento</p>
+        <p class="text-ivory/45 text-[13px] mt-0.5">No empiezas de cero</p>
+      </div>
+      <div>
         <p class="font-mono text-[11px] text-idea tracking-widest">PERFILES</p>
         <p class="text-ivory font-display font-bold text-base mt-1.5">De operativo a directivo</p>
         <p class="text-ivory/45 text-[13px] mt-0.5">Un proceso configurable</p>
-      </div>
-      <div>
-        <p class="font-mono text-[11px] text-idea tracking-widest">ALCANCE</p>
-        <p class="text-ivory font-display font-bold text-base mt-1.5">Multi-país</p>
-        <p class="text-ivory/45 text-[13px] mt-0.5">Multi-compañía</p>
-      </div>
-      <div>
-        <p class="font-mono text-[11px] text-idea tracking-widest">MÉXICO</p>
-        <p class="text-ivory font-display font-bold text-base mt-1.5">SAT · IMSS · RENAPO</p>
-        <p class="text-ivory/45 text-[13px] mt-0.5">Integración con gobierno</p>
-      </div>
-      <div>
-        <p class="font-mono text-[11px] text-idea tracking-widest">FIRMA</p>
-        <p class="text-ivory font-display font-bold text-base mt-1.5">NOM-151</p>
-        <p class="text-ivory/45 text-[13px] mt-0.5">Con hash y verificación</p>
       </div>
     </div>
   </div>
@@ -815,29 +740,21 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <h2 class="font-display font-extrabold text-ivory text-3xl md:text-5xl tracking-tight mt-4 leading-[1.1]">
       Un buen CV no basta para saber quién hará bien el trabajo.
     </h2>
-    <p class="text-ivory/60 text-lg leading-relaxed mt-7">
-      Contratar bien es la decisión más cara y lenta que toma una empresa todos los días. Y al final
-      del proceso la pregunta sigue siendo la misma: <span class="text-ivory">¿estoy contratando a la
-      persona correcta?</span>
-    </p>
-    <p class="text-ivory/60 text-lg leading-relaxed mt-4">
-      Porque contratar mal no sólo cuesta dinero. Cuesta tiempo. Y el recurso más valioso de una
-      empresa no es el dinero: <span class="text-idea font-medium">es el tiempo.</span>
-    </p>
+    <p class="text-ivory/60 text-lg leading-relaxed mt-7">v.ia estructura el proceso para que tu equipo compare evidencia, aplique su experiencia y decida con mayor claridad.</p>
   </div>
 
   <div class="grid md:grid-cols-3 gap-4 mt-14 reveal">
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-7">
-      <h3 class="font-display font-bold text-ivory text-lg">El reclutador se ahoga</h3>
-      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Cientos de CVs por vacante. Documentos en mano. Cadenas de WhatsApp interminables. Saltar entre el portal, la hoja de cálculo y el sistema de nómina.</p>
+      <h3 class="font-display font-bold text-ivory text-lg">Menos operación</h3>
+      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">CVs, filtros, documentos y seguimiento en un mismo flujo.</p>
     </div>
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-7">
-      <h3 class="font-display font-bold text-ivory text-lg">El candidato se pierde</h3>
-      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Procesos opacos y fríos. Nadie le avisa en qué va. Y muchas veces no tiene correo — pero sí tiene WhatsApp abierto todo el día.</p>
+      <h3 class="font-display font-bold text-ivory text-lg">Más experiencia</h3>
+      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Tu reclutador entrevista, convence y elige; la IA prepara la evidencia.</p>
     </div>
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-7">
-      <h3 class="font-display font-bold text-ivory text-lg">La empresa paga dos veces</h3>
-      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Le renta la audiencia a las bolsas de trabajo cada vez, y vuelve a pagar por encontrar a la misma persona que ya había encontrado antes.</p>
+      <h3 class="font-display font-bold text-ivory text-lg">Un activo acumulable</h3>
+      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Cada candidato puede alimentar tu propia bolsa para futuras vacantes.</p>
     </div>
   </div>
 </section>
@@ -850,8 +767,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       Convierte cada contratación en una decisión trazable.
     </h2>
     <p class="text-ivory/60 mt-5 max-w-2xl text-lg">
-      Cinco momentos para entenderlo. Nueve etapas para operarlo. La inteligencia artificial se
-      encarga de la carga operativa; tu equipo decide.
+      Nueve etapas conectadas. La plataforma opera; tu equipo decide.
     </p>
   </div>
 
@@ -870,7 +786,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">1</span>
         <h3 class="font-display font-bold text-ivory">Requisición y publicación</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">La solicitud abre el flujo. La vacante se publica en el portal propio, con código QR y redes, y conserva su estatus hasta cubrirse o cancelarse.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Abre el flujo y publica en portal propio, QR y redes.</p>
     </div>
     <!-- 2 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -878,7 +794,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">2</span>
         <h3 class="font-display font-bold text-ivory">Recibir</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Los CVs entran por donde lleguen: correo, WhatsApp, el QR o carga masiva. Un buzón los registra solo, sin que nadie capture nada a mano.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Centraliza CVs de correo, WhatsApp, QR y carga masiva.</p>
     </div>
     <!-- 3 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -886,7 +802,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">3</span>
         <h3 class="font-display font-bold text-ivory">Una sola base</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Cada CV se extrae, se versiona y se guarda entendiendo su <span class="text-ivory/80">significado</span>, no solo sus palabras. Deja de existir la carpeta perdida.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Extrae, versiona y organiza cada perfil en una base unificada.</p>
     </div>
     <!-- 4 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -894,7 +810,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">4</span>
         <h3 class="font-display font-bold text-ivory">Perfil con IA</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">La IA arma el perfil de la vacante y redacta los cuestionarios de filtro. Antes de ver a un solo candidato, ya está claro qué se busca.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Define requisitos y cuestionarios antes de evaluar candidatos.</p>
     </div>
     <!-- 5 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -902,7 +818,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">5</span>
         <h3 class="font-display font-bold text-ivory">Filtrar</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Cuestionarios calificados por IA y por reglas. Ranking de candidatos con porcentaje de compatibilidad y la evidencia que lo sustenta.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Ordena candidatos por reglas, compatibilidad y evidencia.</p>
     </div>
     <!-- 6 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -910,7 +826,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">6</span>
         <h3 class="font-display font-bold text-ivory">Entrevistar</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">El candidato agenda contra el calendario real del reclutador. La plataforma realiza la primera entrevista y tu equipo se concentra en evaluar a quienes superaron los prefiltros.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Autoagenda y realiza la primera entrevista de la plataforma.</p>
     </div>
     <!-- 7 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -918,7 +834,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">7</span>
         <h3 class="font-display font-bold text-ivory">Expediente</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">La documentación se configura por vacante. La IA valida tipo de documento, nombre y vigencia — y cruza los datos con las dependencias de gobierno.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Valida documento, nombre y vigencia; en México cruza fuentes oficiales.</p>
     </div>
     <!-- 8 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -926,7 +842,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">8</span>
         <h3 class="font-display font-bold text-ivory">Contratar</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">El contrato se genera ya lleno, se firma digitalmente y la persona queda registrada en nómina. Aquí termina lo que casi nadie más cubre.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Genera el contrato, firma y prepara el alta en nómina.</p>
     </div>
     <!-- 9 -->
     <div class="rounded-2xl border border-idea/25 bg-idea/[.06] p-6">
@@ -934,7 +850,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">9</span>
         <h3 class="font-display font-bold text-ivory">Incorporar y conservar</h3>
       </div>
-      <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-3">El proceso acompaña hasta el primer día. Después, los perfiles siguen disponibles para vacantes compatibles y pueden reasignarse sin empezar de cero.</p>
+      <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-3">Acompaña hasta el primer día y conserva el perfil para futuras vacantes.</p>
     </div>
   </div>
 </section>
@@ -948,29 +864,21 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight mt-3 leading-[1.1]">
           La IA organiza la evidencia.<br>Tu equipo toma la decisión.
         </h2>
-        <p class="text-navy/60 text-lg leading-relaxed mt-6">
-          No es una caja negra que descarta gente en silencio. Es un asistente al que tu equipo le
-          habla en español, dentro del mismo sistema donde ya trabaja.
-        </p>
-        <p class="text-navy/60 text-lg leading-relaxed mt-4">
-          Le pides los mejores candidatos para una vacante y te responde con un orden, un porcentaje
-          de compatibilidad y <span class="text-navy font-medium">la evidencia de por qué</span>. Las
-          grandes contrataciones siguen siendo una decisión humana.
-        </p>
+        <p class="text-navy/60 text-lg leading-relaxed mt-6">El asistente ordena candidatos y muestra la evidencia. La decisión sigue en manos de tu equipo.</p>
       </div>
 
       <div class="space-y-4 reveal">
         <div class="bg-white rounded-2xl border border-navy/10 p-7">
           <h3 class="font-display font-bold text-lg">Explica sus razones</h3>
-          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Cada recomendación viene con el criterio que aplicó, qué le falta a cada candidato y qué hacer con quien no quedó. No es un número sin explicación.</p>
+          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Cada recomendación muestra criterios y brechas del candidato.</p>
         </div>
         <div class="bg-white rounded-2xl border border-navy/10 p-7">
-          <h3 class="font-display font-bold text-lg">Sus instrucciones están a la vista</h3>
-          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Las indicaciones que gobiernan a la IA son configurables y auditables desde el panel de administración. Puedes leer exactamente qué se le pidió — y cambiarlo.</p>
+          <h3 class="font-display font-bold text-lg">Se adapta al proceso</h3>
+          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Perfiles, filtros y documentos se configuran para cada vacante.</p>
         </div>
         <div class="bg-white rounded-2xl border border-navy/10 p-7">
           <h3 class="font-display font-bold text-lg">Libera, no reemplaza</h3>
-          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">v.ia elimina la carga operativa para que Recursos Humanos se concentre en lo que sí requiere una persona: entrevistar, convencer y decidir.</p>
+          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Recursos Humanos recupera tiempo para entrevistar, convencer y decidir.</p>
         </div>
       </div>
     </div>
@@ -984,16 +892,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <h2 class="font-display font-extrabold text-ivory text-3xl md:text-5xl tracking-tight mt-3 leading-[1.1]">
       La certeza no termina en el currículum.
     </h2>
-    <p class="text-ivory/60 text-lg leading-relaxed mt-7">
-      Es la diferencia entre que alguien mire un documento y opine que parece auténtico, y que el
-      sistema lo consulte directamente en la fuente oficial. Cuando contratas a cientos de personas,
-      esa diferencia lo es todo.
-    </p>
-    <p class="text-ivory/60 text-lg leading-relaxed mt-4">
-      Contratar en volumen no falla por falta de tecnología: falla en el trámite local. Por eso no nos
-      quedamos en la superficie de cada país. <span class="text-ivory">Hoy, nuestra integración más
-      profunda es México</span> — y es la prueba de hasta dónde bajamos.
-    </p>
+    <p class="text-ivory/60 text-lg leading-relaxed mt-7">En México, v.ia consulta SAT, IMSS y RENAPO antes del alta en nómina.</p>
   </div>
 
   <div class="grid md:grid-cols-2 gap-4 mt-14 reveal">
@@ -1001,18 +900,14 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       <p class="font-mono text-[11px] text-idea tracking-widest">MÉXICO · VALIDACIÓN OFICIAL</p>
       <h3 class="font-display font-bold text-ivory text-xl mt-3">SAT · IMSS · RENAPO</h3>
       <p class="text-ivory/55 text-[15px] leading-relaxed mt-3">
-        La plataforma se conecta con las dependencias para obtener los datos fiscales del timbrado de
-        nómina y <span class="text-ivory/80">validar la autenticidad de los documentos oficiales</span>.
-        Los campos que vienen de gobierno el candidato no los puede editar: se toman de la fuente.
+        Contrasta datos fiscales, identidad y seguridad social con la fuente oficial.
       </p>
     </div>
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-8">
       <p class="font-mono text-[11px] text-idea tracking-widest">FIRMA ELECTRÓNICA</p>
       <h3 class="font-display font-bold text-ivory text-xl mt-3">Con respaldo NOM-151</h3>
       <p class="text-ivory/55 text-[15px] leading-relaxed mt-3">
-        El contrato se genera ya poblado y se firma desde una computadora o un celular. Cada firma
-        queda amparada con <span class="text-ivory/80">verificación por código de un solo uso</span> y
-        un <span class="text-ivory/80">sello criptográfico</span> que prueba que el documento no se alteró.
+        Contrato autollenado, verificación por código y sello criptográfico.
       </p>
     </div>
   </div>
@@ -1021,9 +916,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <p class="font-mono text-[11px] text-idea tracking-widest">EXPEDIENTE DIGITAL</p>
     <h3 class="font-display font-bold text-ivory text-xl mt-3">La IA revisa cada documento antes que tú</h3>
     <p class="text-ivory/55 text-[15px] leading-relaxed mt-3 max-w-3xl">
-      Configuras qué documentos pide cada vacante. Al cargarlos, la inteligencia artificial verifica
-      que sean del tipo correcto, que el nombre coincida y que estén vigentes — y avisa al candidato
-      hasta que el expediente esté completo. Nadie llega a su primer día con papeles faltantes.
+      Verifica tipo, nombre y vigencia antes de completar el expediente.
     </p>
     <div class="flex flex-wrap gap-2 mt-6">
       <span class="text-[12.5px] text-ivory/60 border border-white/10 rounded-full px-3.5 py-1.5">Acta de nacimiento</span>
@@ -1045,15 +938,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight mt-3 leading-[1.1]">
         No vuelvas a empezar de cero<br>en cada vacante.
       </h2>
-      <p class="text-navy/60 text-lg leading-relaxed mt-7">
-        Hoy, cada vez que necesitas gente, le vuelves a pagar a un portal de empleo por encontrarla.
-        Y al siguiente proceso, otra vez. Estás rentando una audiencia que nunca será tuya.
-      </p>
-      <p class="text-navy/60 text-lg leading-relaxed mt-4">
-        v.ia genera la <span class="text-navy font-medium">bolsa de trabajo propia de tu empresa</span>,
-        sin dependencias externas, con conexión continua en el tiempo con cada persona que alguna vez
-        tocó tu puerta. Eso no es un gasto que se repite: es un activo que se acumula.
-      </p>
+      <p class="text-navy/60 text-lg leading-relaxed mt-7">Cada candidato atraído alimenta una bolsa propia que puedes reutilizar. Menos dependencia de portales; más valor acumulado.</p>
     </div>
     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mt-14 reveal">
       <div class="bg-white rounded-2xl border border-navy/10 p-7">
@@ -1084,8 +969,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       Se conecta con lo que tu empresa ya usa.
     </h2>
     <p class="text-ivory/60 text-lg leading-relaxed mt-6">
-      v.ia no llega a reemplazar tu operación: se enchufa a ella. Con mínimo esfuerzo de tu área de
-      sistemas.
+      Conecta mensajería, agenda, evaluación, ATS, HRIS y nómina por etapas.
     </p>
   </div>
 
@@ -1127,54 +1011,6 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
   </div>
 </section>
 
-<!-- ALCANCE · FUENTE: Excel ("multi compañía / multi pais / multi idioma") + guion ES-PT.
-     ⚠ NO se nombran países ni clientes: el despliegue en Uruguay/Argentina salió de una
-     reunión interna del cliente y requiere permiso. Ver petición mínima, punto 6. -->
-<section class="max-w-content mx-auto px-6 pb-24">
-  <div class="rounded-[28px] border border-white/10 bg-white/[.03] p-8 md:p-14 reveal">
-    <div class="grid md:grid-cols-2 gap-12 items-start">
-      <div>
-        <p class="eyebrow text-idea">Alcance</p>
-        <h2 class="font-display font-extrabold text-ivory text-3xl md:text-[2.6rem] tracking-tight mt-3 leading-[1.12]">
-          Un mapa lleno de alfileres no contrata a nadie.
-        </h2>
-        <p class="text-ivory/60 text-lg leading-relaxed mt-6">
-          Podríamos enseñarte un mapa con alfileres en veinte países. No te serviría de nada. Una
-          plataforma puede presumir presencia en decenas de países y, en el tuyo, no saber si la
-          identificación que te entregó un candidato es auténtica.
-        </p>
-        <p class="text-ivory/70 text-lg leading-relaxed mt-4">
-          <span class="text-ivory font-medium">La cobertura es fácil de presumir. La profundidad hay
-          que demostrarla.</span>
-        </p>
-        <p class="text-ivory/60 text-lg leading-relaxed mt-4">
-          Estamos abriendo operaciones rápido, y a cada una entramos con el mismo estándar: bajar hasta
-          el trámite local. México es la prueba de hasta dónde llegamos — hasta preguntarle a las
-          dependencias.
-        </p>
-      </div>
-      <div class="grid sm:grid-cols-2 gap-4">
-        <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6">
-          <p class="font-mono text-[11px] text-idea tracking-widest">MULTI-COMPAÑÍA</p>
-          <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-2.5">Varias empresas o marcas del mismo grupo, sobre una sola plataforma, sin que sus datos se mezclen.</p>
-        </div>
-        <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6">
-          <p class="font-mono text-[11px] text-idea tracking-widest">MULTI-PAÍS</p>
-          <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-2.5">Cada país con su propio proceso, sus documentos y sus reglas. Porque contratar no se hace igual en todos lados.</p>
-        </div>
-        <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6">
-          <p class="font-mono text-[11px] text-idea tracking-widest">ESPAÑOL · PORTUGUÉS</p>
-          <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-2.5">La plataforma ya está disponible en español y portugués. Inglés sigue en preparación.</p>
-        </div>
-        <div class="rounded-2xl border border-idea/25 bg-idea/[.06] p-6">
-          <p class="font-mono text-[11px] text-idea tracking-widest">Y MIENTRAS CRECEMOS</p>
-          <p class="text-ivory/70 text-[14.5px] leading-relaxed mt-2.5">No eres el cliente número diez mil. Cuando entramos a tu operación, tu proceso define la configuración.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- EL RITMO · FUENTE: guion .docx + explainer. Desarma el miedo a la implementación. -->
 <section class="px-3 pb-6">
   <div class="relative max-w-[1600px] mx-auto rounded-[28px] overflow-hidden p-8 md:p-16"
@@ -1186,12 +1022,10 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         En 15 días sabes si funciona.
       </h2>
       <p class="text-ivory/60 text-lg leading-relaxed mt-7">
-        Sabemos cuál es el miedo real: que meterse a un proyecto de tecnología se convierta en un pozo
-        sin fondo de dos años, y que mientras tanto tu operación se detenga. Por eso no pedimos un acto
-        de fe.
+        Prueba el flujo con vacantes reales antes de decidir cómo escalarlo.
       </p>
       <p class="text-ivory/70 text-lg leading-relaxed mt-4">
-        En quince días sabes si funciona. En semanas estás en producción.
+        Configuración, prueba y aprendizaje sobre tu proceso.
       </p>
     </div>
     <div class="relative grid md:grid-cols-3 gap-4 mt-12 reveal">
@@ -1223,15 +1057,14 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         Deja de adivinar<br>a quién contratar.
       </h2>
       <p class="text-navy/60 text-lg leading-relaxed mt-7">
-        No estamos ofreciendo licencias. Estamos ofreciendo tiempo, confianza, velocidad e información
-        — para que encuentres a la persona que va a hacer crecer tu negocio.
+        Conoce cómo v.ia aplicaría evidencia, automatización y experiencia a una vacante real.
       </p>
       <div class="mt-10">
         <a href="contact.html" class="inline-block bg-idea text-navy font-display font-bold rounded-full px-8 py-4 hover:brightness-95 transition">
           Solicitar una demostración &rarr;
         </a>
       </div>
-      <p class="text-navy/40 text-sm mt-6">Transformemos juntos el mundo del reclutamiento.</p>
+      <p class="text-navy/40 text-sm mt-6">Una conversación concreta sobre tu proceso.</p>
     </div>
   </div>
 </section>
@@ -1253,9 +1086,8 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         Contrata a escala sin convertir personas en expedientes.
       </h1>
       <p class="text-ivory/70 text-lg md:text-xl leading-relaxed mt-7 max-w-2xl">
-        Atracción, evaluación, entrevista, expediente, contrato y alta en nómina. Desde alto volumen
-        operativo hasta talento especializado y directivo, <span class="text-ivory">todo en una
-        plataforma</span>.
+        De la requisición al primer día: <span class="text-ivory">evidencia para decidir, experiencia
+        humana para elegir y una bolsa de talento que crece contigo</span>.
       </p>
       <div class="mt-9 flex flex-wrap items-center gap-4">
         <a href="contact.html" class="bg-idea text-navy font-display font-bold rounded-full px-7 py-3.5 hover:brightness-95 transition">
@@ -1270,24 +1102,24 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <!-- Pruebas de solidez: hechos verificables, no adjetivos -->
     <div class="relative mt-12 pt-8 border-t border-white/10 grid grid-cols-2 md:grid-cols-4 gap-6">
       <div>
+        <p class="font-mono text-[11px] text-idea tracking-widest">PRECISIÓN</p>
+        <p class="text-ivory font-display font-bold text-base mt-1.5">Evidencia para decidir</p>
+        <p class="text-ivory/45 text-[13px] mt-0.5">No intuición aislada</p>
+      </div>
+      <div>
+        <p class="font-mono text-[11px] text-idea tracking-widest">EXPERIENCIA</p>
+        <p class="text-ivory font-display font-bold text-base mt-1.5">Tu equipo conserva el criterio</p>
+        <p class="text-ivory/45 text-[13px] mt-0.5">La IA quita carga</p>
+      </div>
+      <div>
+        <p class="font-mono text-[11px] text-idea tracking-widest">ACTIVO PROPIO</p>
+        <p class="text-ivory font-display font-bold text-base mt-1.5">Tu bolsa de talento</p>
+        <p class="text-ivory/45 text-[13px] mt-0.5">No empiezas de cero</p>
+      </div>
+      <div>
         <p class="font-mono text-[11px] text-idea tracking-widest">PERFILES</p>
         <p class="text-ivory font-display font-bold text-base mt-1.5">De operativo a directivo</p>
         <p class="text-ivory/45 text-[13px] mt-0.5">Un proceso configurable</p>
-      </div>
-      <div>
-        <p class="font-mono text-[11px] text-idea tracking-widest">ALCANCE</p>
-        <p class="text-ivory font-display font-bold text-base mt-1.5">Multi-país</p>
-        <p class="text-ivory/45 text-[13px] mt-0.5">Multi-compañía</p>
-      </div>
-      <div>
-        <p class="font-mono text-[11px] text-idea tracking-widest">MÉXICO</p>
-        <p class="text-ivory font-display font-bold text-base mt-1.5">SAT · IMSS · RENAPO</p>
-        <p class="text-ivory/45 text-[13px] mt-0.5">Integración con gobierno</p>
-      </div>
-      <div>
-        <p class="font-mono text-[11px] text-idea tracking-widest">FIRMA</p>
-        <p class="text-ivory font-display font-bold text-base mt-1.5">NOM-151</p>
-        <p class="text-ivory/45 text-[13px] mt-0.5">Con hash y verificación</p>
       </div>
     </div>
   </div>
@@ -1300,29 +1132,21 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <h2 class="font-display font-extrabold text-ivory text-3xl md:text-5xl tracking-tight mt-4 leading-[1.1]">
       La experiencia del candidato también decide quién llega al primer día.
     </h2>
-    <p class="text-ivory/60 text-lg leading-relaxed mt-7">
-      Contratar bien es la decisión más cara y lenta que toma una empresa todos los días. Y al final
-      del proceso la pregunta sigue siendo la misma: <span class="text-ivory">¿estoy contratando a la
-      persona correcta?</span>
-    </p>
-    <p class="text-ivory/60 text-lg leading-relaxed mt-4">
-      Porque contratar mal no sólo cuesta dinero. Cuesta tiempo. Y el recurso más valioso de una
-      empresa no es el dinero: <span class="text-idea font-medium">es el tiempo.</span>
-    </p>
+    <p class="text-ivory/60 text-lg leading-relaxed mt-7">v.ia estructura el proceso para que tu equipo compare evidencia, aplique su experiencia y decida con mayor claridad.</p>
   </div>
 
   <div class="grid md:grid-cols-3 gap-4 mt-14 reveal">
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-7">
-      <h3 class="font-display font-bold text-ivory text-lg">El reclutador se ahoga</h3>
-      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Cientos de CVs por vacante. Documentos en mano. Cadenas de WhatsApp interminables. Saltar entre el portal, la hoja de cálculo y el sistema de nómina.</p>
+      <h3 class="font-display font-bold text-ivory text-lg">Menos operación</h3>
+      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">CVs, filtros, documentos y seguimiento en un mismo flujo.</p>
     </div>
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-7">
-      <h3 class="font-display font-bold text-ivory text-lg">El candidato se pierde</h3>
-      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Procesos opacos y fríos. Nadie le avisa en qué va. Y muchas veces no tiene correo — pero sí tiene WhatsApp abierto todo el día.</p>
+      <h3 class="font-display font-bold text-ivory text-lg">Más experiencia</h3>
+      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Tu reclutador entrevista, convence y elige; la IA prepara la evidencia.</p>
     </div>
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-7">
-      <h3 class="font-display font-bold text-ivory text-lg">La empresa paga dos veces</h3>
-      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Le renta la audiencia a las bolsas de trabajo cada vez, y vuelve a pagar por encontrar a la misma persona que ya había encontrado antes.</p>
+      <h3 class="font-display font-bold text-ivory text-lg">Un activo acumulable</h3>
+      <p class="text-ivory/55 text-[15px] leading-relaxed mt-2.5">Cada candidato puede alimentar tu propia bolsa para futuras vacantes.</p>
     </div>
   </div>
 </section>
@@ -1335,8 +1159,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       Automatiza el proceso. Conserva la conversación humana.
     </h2>
     <p class="text-ivory/60 mt-5 max-w-2xl text-lg">
-      Cinco momentos para entenderlo. Nueve etapas para operarlo. La inteligencia artificial se
-      encarga de la carga operativa; tu equipo decide.
+      Nueve etapas conectadas. La plataforma opera; tu equipo decide.
     </p>
   </div>
 
@@ -1355,7 +1178,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">1</span>
         <h3 class="font-display font-bold text-ivory">Requisición y publicación</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">La solicitud abre el flujo. La vacante se publica en el portal propio, con código QR y redes, y conserva su estatus hasta cubrirse o cancelarse.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Abre el flujo y publica en portal propio, QR y redes.</p>
     </div>
     <!-- 2 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -1363,7 +1186,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">2</span>
         <h3 class="font-display font-bold text-ivory">Recibir</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Los CVs entran por donde lleguen: correo, WhatsApp, el QR o carga masiva. Un buzón los registra solo, sin que nadie capture nada a mano.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Centraliza CVs de correo, WhatsApp, QR y carga masiva.</p>
     </div>
     <!-- 3 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -1371,7 +1194,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">3</span>
         <h3 class="font-display font-bold text-ivory">Una sola base</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Cada CV se extrae, se versiona y se guarda entendiendo su <span class="text-ivory/80">significado</span>, no solo sus palabras. Deja de existir la carpeta perdida.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Extrae, versiona y organiza cada perfil en una base unificada.</p>
     </div>
     <!-- 4 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -1379,7 +1202,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">4</span>
         <h3 class="font-display font-bold text-ivory">Perfil con IA</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">La IA arma el perfil de la vacante y redacta los cuestionarios de filtro. Antes de ver a un solo candidato, ya está claro qué se busca.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Define requisitos y cuestionarios antes de evaluar candidatos.</p>
     </div>
     <!-- 5 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -1387,7 +1210,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">5</span>
         <h3 class="font-display font-bold text-ivory">Filtrar</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Cuestionarios calificados por IA y por reglas. Ranking de candidatos con porcentaje de compatibilidad y la evidencia que lo sustenta.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Ordena candidatos por reglas, compatibilidad y evidencia.</p>
     </div>
     <!-- 6 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -1395,7 +1218,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">6</span>
         <h3 class="font-display font-bold text-ivory">Entrevistar</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">El candidato agenda contra el calendario real del reclutador. La plataforma realiza la primera entrevista y tu equipo se concentra en evaluar a quienes superaron los prefiltros.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Autoagenda y realiza la primera entrevista de la plataforma.</p>
     </div>
     <!-- 7 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -1403,7 +1226,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">7</span>
         <h3 class="font-display font-bold text-ivory">Expediente</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">La documentación se configura por vacante. La IA valida tipo de documento, nombre y vigencia — y cruza los datos con las dependencias de gobierno.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Valida documento, nombre y vigencia; en México cruza fuentes oficiales.</p>
     </div>
     <!-- 8 -->
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6 hover:border-idea/30 transition">
@@ -1411,7 +1234,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">8</span>
         <h3 class="font-display font-bold text-ivory">Contratar</h3>
       </div>
-      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">El contrato se genera ya lleno, se firma digitalmente y la persona queda registrada en nómina. Aquí termina lo que casi nadie más cubre.</p>
+      <p class="text-ivory/55 text-[14.5px] leading-relaxed mt-3">Genera el contrato, firma y prepara el alta en nómina.</p>
     </div>
     <!-- 9 -->
     <div class="rounded-2xl border border-idea/25 bg-idea/[.06] p-6">
@@ -1419,7 +1242,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <span class="w-8 h-8 rounded-lg bg-idea text-navy font-display font-bold text-sm flex items-center justify-center shrink-0">9</span>
         <h3 class="font-display font-bold text-ivory">Incorporar y conservar</h3>
       </div>
-      <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-3">El proceso acompaña hasta el primer día. Después, los perfiles siguen disponibles para vacantes compatibles y pueden reasignarse sin empezar de cero.</p>
+      <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-3">Acompaña hasta el primer día y conserva el perfil para futuras vacantes.</p>
     </div>
   </div>
 </section>
@@ -1433,29 +1256,21 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight mt-3 leading-[1.1]">
           La tecnología hace el seguimiento.<br>Tu equipo hace la diferencia.
         </h2>
-        <p class="text-navy/60 text-lg leading-relaxed mt-6">
-          No es una caja negra que descarta gente en silencio. Es un asistente al que tu equipo le
-          habla en español, dentro del mismo sistema donde ya trabaja.
-        </p>
-        <p class="text-navy/60 text-lg leading-relaxed mt-4">
-          Le pides los mejores candidatos para una vacante y te responde con un orden, un porcentaje
-          de compatibilidad y <span class="text-navy font-medium">la evidencia de por qué</span>. Las
-          grandes contrataciones siguen siendo una decisión humana.
-        </p>
+        <p class="text-navy/60 text-lg leading-relaxed mt-6">El asistente ordena candidatos y muestra la evidencia. La decisión sigue en manos de tu equipo.</p>
       </div>
 
       <div class="space-y-4 reveal">
         <div class="bg-white rounded-2xl border border-navy/10 p-7">
           <h3 class="font-display font-bold text-lg">Explica sus razones</h3>
-          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Cada recomendación viene con el criterio que aplicó, qué le falta a cada candidato y qué hacer con quien no quedó. No es un número sin explicación.</p>
+          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Cada recomendación muestra criterios y brechas del candidato.</p>
         </div>
         <div class="bg-white rounded-2xl border border-navy/10 p-7">
-          <h3 class="font-display font-bold text-lg">Sus instrucciones están a la vista</h3>
-          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Las indicaciones que gobiernan a la IA son configurables y auditables desde el panel de administración. Puedes leer exactamente qué se le pidió — y cambiarlo.</p>
+          <h3 class="font-display font-bold text-lg">Se adapta al proceso</h3>
+          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Perfiles, filtros y documentos se configuran para cada vacante.</p>
         </div>
         <div class="bg-white rounded-2xl border border-navy/10 p-7">
           <h3 class="font-display font-bold text-lg">Libera, no reemplaza</h3>
-          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">v.ia elimina la carga operativa para que Recursos Humanos se concentre en lo que sí requiere una persona: entrevistar, convencer y decidir.</p>
+          <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Recursos Humanos recupera tiempo para entrevistar, convencer y decidir.</p>
         </div>
       </div>
     </div>
@@ -1469,16 +1284,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <h2 class="font-display font-extrabold text-ivory text-3xl md:text-5xl tracking-tight mt-3 leading-[1.1]">
       Menos documentos persiguiéndote. Más personas avanzando.
     </h2>
-    <p class="text-ivory/60 text-lg leading-relaxed mt-7">
-      Es la diferencia entre que alguien mire un documento y opine que parece auténtico, y que el
-      sistema lo consulte directamente en la fuente oficial. Cuando contratas a cientos de personas,
-      esa diferencia lo es todo.
-    </p>
-    <p class="text-ivory/60 text-lg leading-relaxed mt-4">
-      Contratar en volumen no falla por falta de tecnología: falla en el trámite local. Por eso no nos
-      quedamos en la superficie de cada país. <span class="text-ivory">Hoy, nuestra integración más
-      profunda es México</span> — y es la prueba de hasta dónde bajamos.
-    </p>
+    <p class="text-ivory/60 text-lg leading-relaxed mt-7">En México, v.ia consulta SAT, IMSS y RENAPO antes del alta en nómina.</p>
   </div>
 
   <div class="grid md:grid-cols-2 gap-4 mt-14 reveal">
@@ -1486,18 +1292,14 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       <p class="font-mono text-[11px] text-idea tracking-widest">MÉXICO · VALIDACIÓN OFICIAL</p>
       <h3 class="font-display font-bold text-ivory text-xl mt-3">SAT · IMSS · RENAPO</h3>
       <p class="text-ivory/55 text-[15px] leading-relaxed mt-3">
-        La plataforma se conecta con las dependencias para obtener los datos fiscales del timbrado de
-        nómina y <span class="text-ivory/80">validar la autenticidad de los documentos oficiales</span>.
-        Los campos que vienen de gobierno el candidato no los puede editar: se toman de la fuente.
+        Contrasta datos fiscales, identidad y seguridad social con la fuente oficial.
       </p>
     </div>
     <div class="rounded-2xl border border-white/10 bg-white/[.03] p-8">
       <p class="font-mono text-[11px] text-idea tracking-widest">FIRMA ELECTRÓNICA</p>
       <h3 class="font-display font-bold text-ivory text-xl mt-3">Con respaldo NOM-151</h3>
       <p class="text-ivory/55 text-[15px] leading-relaxed mt-3">
-        El contrato se genera ya poblado y se firma desde una computadora o un celular. Cada firma
-        queda amparada con <span class="text-ivory/80">verificación por código de un solo uso</span> y
-        un <span class="text-ivory/80">sello criptográfico</span> que prueba que el documento no se alteró.
+        Contrato autollenado, verificación por código y sello criptográfico.
       </p>
     </div>
   </div>
@@ -1506,9 +1308,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <p class="font-mono text-[11px] text-idea tracking-widest">EXPEDIENTE DIGITAL</p>
     <h3 class="font-display font-bold text-ivory text-xl mt-3">La IA revisa cada documento antes que tú</h3>
     <p class="text-ivory/55 text-[15px] leading-relaxed mt-3 max-w-3xl">
-      Configuras qué documentos pide cada vacante. Al cargarlos, la inteligencia artificial verifica
-      que sean del tipo correcto, que el nombre coincida y que estén vigentes — y avisa al candidato
-      hasta que el expediente esté completo. Nadie llega a su primer día con papeles faltantes.
+      Verifica tipo, nombre y vigencia antes de completar el expediente.
     </p>
     <div class="flex flex-wrap gap-2 mt-6">
       <span class="text-[12.5px] text-ivory/60 border border-white/10 rounded-full px-3.5 py-1.5">Acta de nacimiento</span>
@@ -1530,15 +1330,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight mt-3 leading-[1.1]">
         Tu relación con el talento no termina<br>cuando cierra una vacante.
       </h2>
-      <p class="text-navy/60 text-lg leading-relaxed mt-7">
-        Hoy, cada vez que necesitas gente, le vuelves a pagar a un portal de empleo por encontrarla.
-        Y al siguiente proceso, otra vez. Estás rentando una audiencia que nunca será tuya.
-      </p>
-      <p class="text-navy/60 text-lg leading-relaxed mt-4">
-        v.ia genera la <span class="text-navy font-medium">bolsa de trabajo propia de tu empresa</span>,
-        sin dependencias externas, con conexión continua en el tiempo con cada persona que alguna vez
-        tocó tu puerta. Eso no es un gasto que se repite: es un activo que se acumula.
-      </p>
+      <p class="text-navy/60 text-lg leading-relaxed mt-7">Cada candidato atraído alimenta una bolsa propia que puedes reutilizar. Menos dependencia de portales; más valor acumulado.</p>
     </div>
     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mt-14 reveal">
       <div class="bg-white rounded-2xl border border-navy/10 p-7">
@@ -1569,8 +1361,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       Se conecta con lo que tu empresa ya usa.
     </h2>
     <p class="text-ivory/60 text-lg leading-relaxed mt-6">
-      v.ia no llega a reemplazar tu operación: se enchufa a ella. Con mínimo esfuerzo de tu área de
-      sistemas.
+      Conecta mensajería, agenda, evaluación, ATS, HRIS y nómina por etapas.
     </p>
   </div>
 
@@ -1612,54 +1403,6 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
   </div>
 </section>
 
-<!-- ALCANCE · FUENTE: Excel ("multi compañía / multi pais / multi idioma") + guion ES-PT.
-     ⚠ NO se nombran países ni clientes: el despliegue en Uruguay/Argentina salió de una
-     reunión interna del cliente y requiere permiso. Ver petición mínima, punto 6. -->
-<section class="max-w-content mx-auto px-6 pb-24">
-  <div class="rounded-[28px] border border-white/10 bg-white/[.03] p-8 md:p-14 reveal">
-    <div class="grid md:grid-cols-2 gap-12 items-start">
-      <div>
-        <p class="eyebrow text-idea">Alcance</p>
-        <h2 class="font-display font-extrabold text-ivory text-3xl md:text-[2.6rem] tracking-tight mt-3 leading-[1.12]">
-          Un mapa lleno de alfileres no contrata a nadie.
-        </h2>
-        <p class="text-ivory/60 text-lg leading-relaxed mt-6">
-          Podríamos enseñarte un mapa con alfileres en veinte países. No te serviría de nada. Una
-          plataforma puede presumir presencia en decenas de países y, en el tuyo, no saber si la
-          identificación que te entregó un candidato es auténtica.
-        </p>
-        <p class="text-ivory/70 text-lg leading-relaxed mt-4">
-          <span class="text-ivory font-medium">La cobertura es fácil de presumir. La profundidad hay
-          que demostrarla.</span>
-        </p>
-        <p class="text-ivory/60 text-lg leading-relaxed mt-4">
-          Estamos abriendo operaciones rápido, y a cada una entramos con el mismo estándar: bajar hasta
-          el trámite local. México es la prueba de hasta dónde llegamos — hasta preguntarle a las
-          dependencias.
-        </p>
-      </div>
-      <div class="grid sm:grid-cols-2 gap-4">
-        <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6">
-          <p class="font-mono text-[11px] text-idea tracking-widest">MULTI-COMPAÑÍA</p>
-          <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-2.5">Varias empresas o marcas del mismo grupo, sobre una sola plataforma, sin que sus datos se mezclen.</p>
-        </div>
-        <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6">
-          <p class="font-mono text-[11px] text-idea tracking-widest">MULTI-PAÍS</p>
-          <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-2.5">Cada país con su propio proceso, sus documentos y sus reglas. Porque contratar no se hace igual en todos lados.</p>
-        </div>
-        <div class="rounded-2xl border border-white/10 bg-white/[.03] p-6">
-          <p class="font-mono text-[11px] text-idea tracking-widest">ESPAÑOL · PORTUGUÉS</p>
-          <p class="text-ivory/60 text-[14.5px] leading-relaxed mt-2.5">La plataforma ya está disponible en español y portugués. Inglés sigue en preparación.</p>
-        </div>
-        <div class="rounded-2xl border border-idea/25 bg-idea/[.06] p-6">
-          <p class="font-mono text-[11px] text-idea tracking-widest">Y MIENTRAS CRECEMOS</p>
-          <p class="text-ivory/70 text-[14.5px] leading-relaxed mt-2.5">No eres el cliente número diez mil. Cuando entramos a tu operación, tu proceso define la configuración.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- EL RITMO · FUENTE: guion .docx + explainer. Desarma el miedo a la implementación. -->
 <section class="px-3 pb-6">
   <div class="relative max-w-[1600px] mx-auto rounded-[28px] overflow-hidden p-8 md:p-16"
@@ -1671,12 +1414,10 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         En 15 días sabes si funciona.
       </h2>
       <p class="text-ivory/60 text-lg leading-relaxed mt-7">
-        Sabemos cuál es el miedo real: que meterse a un proyecto de tecnología se convierta en un pozo
-        sin fondo de dos años, y que mientras tanto tu operación se detenga. Por eso no pedimos un acto
-        de fe.
+        Prueba el flujo con vacantes reales antes de decidir cómo escalarlo.
       </p>
       <p class="text-ivory/70 text-lg leading-relaxed mt-4">
-        En quince días sabes si funciona. En semanas estás en producción.
+        Configuración, prueba y aprendizaje sobre tu proceso.
       </p>
     </div>
     <div class="relative grid md:grid-cols-3 gap-4 mt-12 reveal">
@@ -1708,15 +1449,14 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
         Haz más humano cada proceso,<br>incluso cuando crece.
       </h2>
       <p class="text-navy/60 text-lg leading-relaxed mt-7">
-        No estamos ofreciendo licencias. Estamos ofreciendo tiempo, confianza, velocidad e información
-        — para que encuentres a la persona que va a hacer crecer tu negocio.
+        Conoce cómo v.ia aplicaría evidencia, automatización y experiencia a una vacante real.
       </p>
       <div class="mt-10">
         <a href="contact.html" class="inline-block bg-idea text-navy font-display font-bold rounded-full px-8 py-4 hover:brightness-95 transition">
           Solicitar una demostración &rarr;
         </a>
       </div>
-      <p class="text-navy/40 text-sm mt-6">Transformemos juntos el mundo del reclutamiento.</p>
+      <p class="text-navy/40 text-sm mt-6">Una conversación concreta sobre tu proceso.</p>
     </div>
   </div>
 </section>
@@ -1885,8 +1625,8 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
 
     <div class="grid md:grid-cols-3 gap-4 mt-14 reveal">
       <div class="bg-white rounded-2xl border border-navy/10 p-7">
-        <h3 class="font-display font-bold text-lg">Las instrucciones están a la vista</h3>
-        <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Las indicaciones que gobiernan a la IA son configurables y auditables desde el panel de administración. Puedes leer exactamente qué se le pidió — y cambiarlo.</p>
+        <h3 class="font-display font-bold text-lg">El proceso define el criterio</h3>
+        <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Perfiles, filtros y documentos se configuran para cada vacante antes de evaluar candidatos.</p>
       </div>
       <div class="bg-white rounded-2xl border border-navy/10 p-7">
         <h3 class="font-display font-bold text-lg">Cada decisión trae su evidencia</h3>
@@ -1968,6 +1708,7 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       <form id="contact-form"
             action="https://api.web3forms.com/submit"
             method="POST"
+            data-lead-status="pending-configuration"
             novalidate
             class="bg-white rounded-2xl border border-navy/10 p-7 md:p-9">
         <input type="hidden" name="access_key" value="TU_ACCESS_KEY_WEB3FORMS">
@@ -2039,12 +1780,17 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
           </div>
 
           <!-- Submit -->
-          <button type="submit"
+          <button id="contact-submit" type="submit"
                   class="w-full mt-2 inline-block bg-idea text-navy font-display font-bold text-sm rounded-full px-5 py-3.5 hover:brightness-95 transition">
             Solicitar demostraci&oacute;n &rarr;
           </button>
         </div>
       </form>
+
+      <div id="contact-pending" class="hidden mt-4 rounded-2xl border border-idea/60 bg-navy text-ivory p-5" role="status">
+        <p class="font-display font-bold">Formulario todavía no activado</p>
+        <p class="text-ivory/70 text-sm leading-relaxed mt-1">La maqueta no enviará ni almacenará tus datos hasta conectar el destino de leads y publicar el aviso de privacidad aprobado.</p>
+      </div>
 
       <!-- Estado de éxito (demo) -->
       <div id="contact-success" class="hidden bg-white rounded-2xl border border-navy/10 p-9 text-center">
@@ -2097,13 +1843,10 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <h1 class="font-display font-extrabold text-ivory text-4xl md:text-5xl tracking-tight mt-3">Política de privacidad</h1>
     <p class="text-ivory/50 text-sm mt-4">Última actualización: [FECHA] · <span class="text-idea">Borrador — reemplazar por el texto legal definitivo.</span></p>
 
-    <div class="mt-10 space-y-8 text-ivory/70 leading-relaxed">
-      <div><h2 class="font-display font-bold text-ivory text-xl mb-2">1. Responsable del tratamiento</h2><p>v.ia ("nosotros") es responsable del tratamiento de los datos personales que nos facilitas a través de este sitio. Para cualquier cuestión sobre privacidad, escríbenos a [correo de contacto].</p></div>
-      <div><h2 class="font-display font-bold text-ivory text-xl mb-2">2. Datos que recopilamos</h2><p>Recopilamos los datos que nos proporcionas voluntariamente en nuestros formularios (nombre, empresa, email, teléfono y el reto de RR.HH. indicado), así como datos técnicos básicos de navegación.</p></div>
-      <div><h2 class="font-display font-bold text-ivory text-xl mb-2">3. Finalidades</h2><p>Usamos tus datos <b>&uacute;nicamente</b> para responder a tu solicitud y agendar una demostraci&oacute;n. No los usamos para ninguna finalidad distinta sin tu consentimiento, y no los compartimos con terceros.</p></div>
-      <div><h2 class="font-display font-bold text-ivory text-xl mb-2">4. Conservación</h2><p>Conservamos tus datos el tiempo necesario para gestionar la relación comercial y cumplir con las obligaciones legales aplicables.</p></div>
-      <div><h2 class="font-display font-bold text-ivory text-xl mb-2">5. Tus derechos</h2><p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiéndonos a [correo de contacto]. También puedes reclamar ante la autoridad de control competente.</p></div>
-      <div><h2 class="font-display font-bold text-ivory text-xl mb-2">6. Seguridad</h2><p>Aplicamos medidas t&eacute;cnicas y organizativas para proteger tus datos. M&aacute;s detalles en nuestra <a href="security.html" class="text-idea hover:underline">p&aacute;gina de seguridad</a>.</p></div>
+    <div class="mt-10 rounded-2xl border border-idea/40 bg-white/[.04] p-7 text-ivory/70 leading-relaxed">
+      <h2 class="font-display font-bold text-ivory text-xl">Documento pendiente de incorporación</h2>
+      <p class="mt-3">Esta maqueta no presenta un aviso como si fuera vigente. Antes de activar cualquier formulario, v.ia debe incorporar el texto aprobado que identifique al responsable, domicilio, finalidades, transferencias, conservación y mecanismo para ejercer derechos ARCO.</p>
+      <p class="mt-3">Mientras ese documento no exista, el formulario permanece bloqueado y no debe enviar ni almacenar datos personales.</p>
     </div>
 
     <a href="index.html" class="inline-block mt-12 text-idea hover:underline">← Volver al inicio</a>
@@ -2117,13 +1860,10 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
     <h1 class="font-display font-extrabold text-ivory text-4xl md:text-5xl tracking-tight mt-3">Términos del servicio</h1>
     <p class="text-ivory/50 text-sm mt-4">Última actualización: [FECHA] · <span class="text-idea">Borrador — reemplazar por el texto legal definitivo.</span></p>
 
-    <div class="mt-10 space-y-8 text-ivory/70 leading-relaxed">
-      <div><h2 class="font-display font-bold text-ivory text-xl mb-2">1. Aceptación de los términos</h2><p>Al acceder y usar este sitio y los servicios de v.ia aceptas estos términos. Si no estás de acuerdo, por favor no utilices el servicio.</p></div>
-      <div><h2 class="font-display font-bold text-ivory text-xl mb-2">2. Uso del servicio</h2><p>v.ia proporciona agentes de IA para procesos de RR.HH. Te comprometes a usar el servicio de forma lícita y a no interferir con su funcionamiento ni con la seguridad de la plataforma.</p></div>
-      <div><h2 class="font-display font-bold text-ivory text-xl mb-2">3. Cuentas y acceso</h2><p>Eres responsable de mantener la confidencialidad de las credenciales de acceso y de toda la actividad que ocurra bajo tu cuenta.</p></div>
-      <div><h2 class="font-display font-bold text-ivory text-xl mb-2">4. Propiedad intelectual</h2><p>Todo el contenido, marcas y software del sitio son propiedad de v.ia o de sus licenciantes y están protegidos por la legislación aplicable.</p></div>
-      <div><h2 class="font-display font-bold text-ivory text-xl mb-2">5. Limitación de responsabilidad</h2><p>El servicio se ofrece "tal cual". En la máxima medida permitida por la ley, v.ia no será responsable de daños indirectos derivados del uso del servicio.</p></div>
-      <div><h2 class="font-display font-bold text-ivory text-xl mb-2">6. Cambios y ley aplicable</h2><p>Podemos actualizar estos términos; publicaremos la versión vigente en esta página. Estos términos se rigen por la legislación aplicable en la jurisdicción de v.ia.</p></div>
+    <div class="mt-10 rounded-2xl border border-idea/40 bg-white/[.04] p-7 text-ivory/70 leading-relaxed">
+      <h2 class="font-display font-bold text-ivory text-xl">Documento pendiente de incorporación</h2>
+      <p class="mt-3">Los términos comerciales y de uso deben provenir del documento aprobado por v.ia. Esta maqueta no inventa condiciones, propiedad, garantías, limitaciones de responsabilidad ni jurisdicción.</p>
+      <p class="mt-3">El texto definitivo deberá identificar versión, fecha, entidad responsable y alcance exacto del servicio.</p>
     </div>
 
     <a href="index.html" class="inline-block mt-12 text-idea hover:underline">← Volver al inicio</a>
@@ -2751,8 +2491,8 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
 
     <div class="grid md:grid-cols-3 gap-4 mt-14 reveal">
       <div class="bg-white rounded-2xl border border-navy/10 p-7">
-        <h3 class="font-display font-bold text-lg">As instruções ficam à vista</h3>
-        <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Las indicaciones que gobiernan a la IA son configurables y auditables desde el panel de administración. Puedes leer exactamente qué se le pidió — y cambiarlo.</p>
+        <h3 class="font-display font-bold text-lg">O processo define o critério</h3>
+        <p class="text-navy/55 text-[15px] leading-relaxed mt-2.5">Perfis, filtros e documentos são configurados para cada vaga antes de avaliar candidatos.</p>
       </div>
       <div class="bg-white rounded-2xl border border-navy/10 p-7">
         <h3 class="font-display font-bold text-lg">Cada decisão traz sua evidência</h3>
@@ -3127,6 +2867,8 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
 (function () {
   var form = document.getElementById('contact-form');
   var success = document.getElementById('contact-success');
+  var pending = document.getElementById('contact-pending');
+  var submit = document.getElementById('contact-submit');
   if (!form) return;
 
   function clearError(field) {
@@ -3178,13 +2920,27 @@ main a.bg-idea.rounded-full.px-8{padding-left:2rem;padding-right:2rem}
       return;
     }
 
-    // DEMO: no se envía a Web3Forms. Muestra el estado de gracias inline.
-    // En producción, elimina este preventDefault/return y deja que el form haga POST.
-    form.classList.add('hidden');
-    if (success) {
-      success.classList.remove('hidden');
-      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    var key = form.querySelector('input[name="access_key"]').value.trim();
+    if (!key || key === 'TU_ACCESS_KEY_WEB3FORMS' || form.dataset.leadStatus !== 'active') {
+      if (pending) { pending.classList.remove('hidden'); pending.scrollIntoView({ behavior:'smooth', block:'center' }); }
+      return;
     }
+
+    if (submit) { submit.disabled = true; submit.textContent = 'Enviando…'; }
+    fetch(form.action, { method:'POST', body:new FormData(form), headers:{ Accept:'application/json' } })
+      .then(function (r) { return r.json().then(function (j) { return { ok:r.ok, json:j }; }); })
+      .then(function (result) {
+        if (!result.ok || !result.json || String(result.json.success) !== 'true') throw new Error('Lead no confirmado');
+        form.classList.add('hidden');
+        if (success) { success.classList.remove('hidden'); success.scrollIntoView({ behavior:'smooth', block:'center' }); }
+      })
+      .catch(function () {
+        if (pending) {
+          pending.classList.remove('hidden');
+          pending.querySelector('p:last-child').textContent = 'No pudimos confirmar el envío. Tus datos no se marcaron como recibidos; intenta nuevamente o usa el canal de contacto que v.ia publique.';
+        }
+      })
+      .finally(function () { if (submit) { submit.disabled = false; submit.innerHTML = 'Solicitar demostraci&oacute;n &rarr;'; } });
   });
 })();
 
